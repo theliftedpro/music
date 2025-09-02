@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LiftedPro — Official Site</title>
+  <meta name="description" content="LiftedPro — Father & Son hip-hop from Vancouver Island. Watch videos, stream music, and follow for new drops." />
+  <meta property="og:title" content="LiftedPro — Official Site">
+  <meta property="og:description" content="Father & Son hip-hop. Watch UNO and stream everywhere.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/uno-cover.jpg">
+  <style>
+    :root{--bg:#0b0d10;--fg:#e9edf1;--muted:#aab5c0;--accent:#ef4444;--pill:#111827}
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:radial-gradient(1000px 600px at 10% 0%,rgba(59,130,246,.18),transparent 65%),radial-gradient(800px 500px at 90% 10%,rgba(239,68,68,.18),transparent 60%),var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:44px;height:44px;border-radius:12px;object-fit:cover;border:1px solid #1f2937}
+    .brand h1{font-size:18px;margin:0;font-weight:800;letter-spacing:.3px}
+    .pill{background:var(--pill);border:1px solid #1f2937;padding:8px 14px;border-radius:999px;color:var(--muted)}
+    .hero{display:grid;grid-template-columns:1.1fr 1.6fr;gap:28px;margin-top:28px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}}
+    .cover{position:relative;border-radius:20px;overflow:hidden;border:1px solid #1f2937;box-shadow:0 10px 35px rgba(0,0,0,.35)}
+    .cover img{display:block;width:100%;height:auto}
+    .tag{position:absolute;top:12px;left:12px;background:rgba(17,24,39,.85);backdrop-filter:blur(6px);padding:6px 10px;border-radius:999px;border:1px solid #374151;color:#d1d5db;font-size:12px}
+    .title{font-size:48px;line-height:1.1;margin:8px 0 6px;font-weight:900;letter-spacing:.4px}
+    .subtitle{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 6px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:14px;border:1px solid #1f2937;background:#121822;font-weight:700}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.primary{background:linear-gradient(135deg,var(--accent),#b91c1c)}
+    .card{background:rgba(15,23,42,.7);border:1px solid #1f2937;border-radius:20px;padding:16px;margin-top:16px}
+    .footer{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:28px 0 12px;color:#9ca3af}
+    .socials a{padding:8px 10px;border:1px solid #1f2937;border-radius:12px;background:#0b1220}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="assets/wolf-icon.png" alt="LiftedPro wolf icon"/>
+        <h1>LiftedPro</h1>
+        <span class="pill">New: UNO</span>
+      </div>
+      <a class="pill" href="https://instagram.com/theliftedpro" target="_blank" rel="noopener">Instagram</a>
+    </header>
+    <section class="hero">
+      <div class="cover">
+        <span class="tag">Father + Son Rap</span>
+        <img src="assets/uno-cover.jpg" alt="UNO cover art"/>
+      </div>
+      <div>
+        <h2 class="title">LiftedPro</h2>
+        <p class="subtitle">Boom bap grit + West Coast bounce from Vancouver Island. Family-built with Maxzen on hooks and chaos.</p>
+        <div class="cta">
+          <a class="btn primary" href="/uno/">Listen to <strong>UNO</strong> →</a>
+          <a class="btn" href="https://www.youtube.com/@liftedpromusic" target="_blank" rel="noopener">YouTube</a>
+          <a class="btn" href="https://open.spotify.com/artist/REPLACE_ARTIST_ID" target="_blank" rel="noopener">Spotify</a>
+        </div>
+        <div class="card">
+          <h3 style="margin:6px 6px 12px">Featured Video</h3>
+          <div style="position:relative;width:100%;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid #1f2937">
+            <iframe src="https://www.youtube.com/embed/Xb2MwP663QM" title="UNO — LiftedPro (feat. Maxzen)"
+              style="position:absolute;inset:0;width:100%;height:100%;border:0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div>© <span id="y">2025</span> LiftedPro • Vancouver Island</div>
+      <div class="socials">
+        <a href="https://instagram.com/theliftedpro" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtube.com/@liftedpromusic" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/artist/REPLACE_ARTIST_ID" target="_blank" rel="noopener">Spotify</a>
+      </div>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UNO — LiftedPro (feat. Maxzen)</title>
+  <meta name="description" content="UNO — Father + Son Rap Madness. Watch the music video and stream on your favorite platform." />
+  <meta property="og:title" content="UNO — LiftedPro (feat. Maxzen)" />
+  <meta property="og:description" content="Father + Son Rap Madness. Watch the music video and stream on your favorite platform." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/uno-cover.jpg" />
+  <style>
+    :root{--bg:#0b0d10;--fg:#e9edf1;--muted:#aab5c0;--accent:#ef4444;--accent2:#3b82f6;--pill:#111827}
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:radial-gradient(1000px 600px at 10% 0%,rgba(59,130,246,.18),transparent 65%),radial-gradient(800px 500px at 90% 10%,rgba(239,68,68,.18),transparent 60%),var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:44px;height:44px;border-radius:12px;object-fit:cover;border:1px solid #1f2937}
+    .brand h1{font-size:18px;margin:0;font-weight:700;letter-spacing:.3px}
+    .pill{background:var(--pill);border:1px solid #1f2937;padding:8px 14px;border-radius:999px;color:var(--muted)}
+    .hero{display:grid;grid-template-columns:1.1fr 1.6fr;gap:28px;margin-top:28px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}}
+    .cover{position:relative;border-radius:20px;overflow:hidden;border:1px solid #1f2937;box-shadow:0 10px 35px rgba(0,0,0,.35)}
+    .cover img{display:block;width:100%;height:auto}
+    .tag{position:absolute;top:12px;left:12px;background:rgba(17,24,39,.85);backdrop-filter:blur(6px);padding:6px 10px;border-radius:999px;border:1px solid #374151;color:#d1d5db;font-size:12px}
+    .title{font-size:48px;line-height:1.1;margin:8px 0 6px;font-weight:900;letter-spacing:.4px}
+    .subtitle{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 6px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:14px;border:1px solid #1f2937;background:#121822;font-weight:700}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.play{background:linear-gradient(135deg,var(--accent),#b91c1c)}
+    .btn.alt{background:#0f172a}
+    .note{font-size:13px;color:#9ca3af}
+    .card{background:rgba(15,23,42,.7);border:1px solid #1f2937;border-radius:20px;padding:16px;margin-top:16px}
+    .embed{position:relative;width:100%;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid #1f2937}
+    .embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}}
+    .footer{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:28px 0 12px;color:#9ca3af}
+    .socials a{padding:8px 10px;border:1px solid #1f2937;border-radius:12px;background:#0b1220}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="../assets/wolf-icon.png" alt="LiftedPro wolf icon"/>
+        <h1>LiftedPro</h1>
+        <span class="pill">New Single: UNO</span>
+      </div>
+      <a class="pill" href="#listen">Listen now →</a>
+    </header>
+    <section class="hero">
+      <div class="cover">
+        <span class="tag">Father + Son Rap Madness</span>
+        <img src="../assets/uno-cover.jpg" alt="UNO cover art"/>
+      </div>
+      <div>
+        <h2 class="title">UNO</h2>
+        <p class="subtitle">LiftedPro feat. Maxzen — boom bap grit + West Coast bounce. Made on Vancouver Island.</p>
+        <div class="cta">
+          <a class="btn play" href="#video"><span>▶</span><span>Watch the Music Video</span></a>
+          <a class="btn alt" href="#listen">Stream Everywhere</a>
+          <a class="btn alt" href="https://instagram.com/theliftedpro" target="_blank" rel="noopener">Follow on Instagram</a>
+        </div>
+        <p class="note">Tip: Best with headphones. Punchy low‑end, crisp hats, and call‑and‑response hooks with Maxzen.</p>
+      </div>
+    </section>
+    <section id="video" class="card">
+      <h3 style="margin:6px 6px 12px">Music Video</h3>
+      <div class="embed">
+        <iframe src="https://www.youtube.com/embed/Xb2MwP663QM" title="UNO — LiftedPro (feat. Maxzen)"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </section>
+    <section id="listen" class="card">
+      <h3 style="margin:6px 6px 12px">Stream UNO</h3>
+      <div class="grid">
+        <div class="card">
+          <h3 style="margin:6px 6px 12px">Spotify</h3>
+          <div class="embed">
+            <iframe style="border-radius:0" src="https://open.spotify.com/embed/track/REPLACE_SPOTIFY_TRACK_ID" loading="lazy"></iframe>
+          </div>
+          <p class="note" style="margin-top:8px">If the embed doesn't load, <a href="https://open.spotify.com" target="_blank" rel="noopener">open on Spotify</a>.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin:6px 6px 12px">Apple Music</h3>
+          <div class="embed">
+            <iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="450" style="width:100%;max-width:100%;overflow:hidden;background:transparent;"
+              sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation"
+              src="https://embed.music.apple.com/ca/album/REPLACE_APPLE_ALBUM_OR_SONG_ID"></iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin:6px 6px 12px">YouTube Music</h3>
+          <div class="embed">
+            <iframe src="https://www.youtube.com/embed/Xb2MwP663QM" title="UNO on YouTube Music"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div>© <span id="y">2025</span> LiftedPro • Vancouver Island</div>
+      <div class="socials">
+        <a href="https://instagram.com/theliftedpro" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtube.com/@liftedpromusic" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/artist/REPLACE_ARTIST_ID" target="_blank" rel="noopener">Spotify</a>
+      </div>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
